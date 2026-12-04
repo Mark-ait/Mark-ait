@@ -1,211 +1,269 @@
-<!-- Hero Section -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                            HERO HEADER                              -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4A90E2&center=true&vCenter=true&width=500&lines=Welcome+to+OAK's+Digital+Space;Full-Stack+Developer;WordPress+Specialist;Creative+Technologist" alt="Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=4A90E2&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+OAK+%F0%9F%91%8B;Full-Stack+Developer;WordPress+Specialist;Creative+Technologist;Building+Elegant+Digital+Experiences" alt="Typing SVG" />
 </div>
 
----
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,100:667eea&height=80&section=header&text=&fontSize=0" width="100%" />
+</div>
 
 <div align="center">
-  
+
 ### 🌟 构建卓越的数字体验
 
----
+**以创新技术与优雅设计，为全球用户打造高质量的 Web 解决方案**
 
-**通过创新技术与优雅设计，打造高质量的 Web 解决方案**
+<br/>
 
-[![Website](https://img.shields.io/badge/Website-lilianhua.com-4A90E2?style=flat-square&logo=globe&logoColor=white)](https://www.lilianhua.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Mark--ait-181717?style=flat-square&logo=github)](https://github.com/Mark-ait)
-[![Email](https://img.shields.io/badge/Email-Connect-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lee@8i5.net)
+<a href="https://www.lilianhua.com/">
+  <img src="https://img.shields.io/badge/🌐_Website-lilianhua.com-4A90E2?style=for-the-badge&logoColor=white" />
+</a>
+<a href="https://github.com/Mark-ait">
+  <img src="https://img.shields.io/badge/GitHub-Mark--ait-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="mailto:lee@8i5.net">
+  <img src="https://img.shields.io/badge/Email-lee@8i5.net-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Mark-ait&label=Profile%20Views&color=4A90E2&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Mark-ait?label=Followers&style=for-the-badge&color=4A90E2&labelColor=181717" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Mark-ait?label=Stars&style=for-the-badge&color=4A90E2&labelColor=181717" alt="Stars" />
 
 </div>
 
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                             ABOUT ME                                -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 ## 👋 关于我
 
-我是一位充满激情的**全栈开发者**与**WordPress 专家**，致力于为全球用户创建卓越的数字体验。在过去的多年开发生涯中，我专注于：
+> *"简单是可靠的先决条件。简单比复杂更难。" —— 每一次设计与实现，都从删繁就简开始。*
 
-- **🎯 定制化解决方案**：深度理解业务需求，设计与实现量身定制的技术方案
-- **⚡ 高性能优化**：通过前沿技术栈实现闪电般的网站速度和顶级用户体验
-- **🔒 安全与可靠性**：遵循最佳实践，确保系统的安全性与稳定性
-- **♻️ 可维护代码**：编写清晰、文档完善、易于维护的代码
-
----
-
-## 🛠️ 技能矩阵
+我是一位充满激情的 **全栈开发者** 与 **WordPress 专家**，致力于为全球用户创建卓越的数字体验。在多年的开发实践中，我始终坚持四条核心原则：
 
 <table>
-  <tr>
-    <td align="center" width="96">
-      <div style="padding: 10px; border-radius: 10px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-        <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
-      </div>
-      <b>Backend</b><br/>
-      <small>PHP • Laravel<br/>WordPress • Node.js</small>
-    </td>
-    <td align="center" width="96">
-      <div style="padding: 10px; border-radius: 10px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
-        <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-      </div>
-      <b>Frontend</b><br/>
-      <small>React • Vue.js<br/>JavaScript • TypeScript</small>
-    </td>
-    <td align="center" width="96">
-      <div style="padding: 10px; border-radius: 10px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
-        <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-      </div>
-      <b>Database</b><br/>
-      <small>MySQL • PostgreSQL<br/>MongoDB • Redis</small>
-    </td>
-    <td align="center" width="96">
-      <div style="padding: 10px; border-radius: 10px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
-        <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-      </div>
-      <b>DevOps</b><br/>
-      <small>Docker • Git<br/>CI/CD • Linux</small>
-    </td>
-  </tr>
+<tr>
+<td width="50%">
+
+### 🎯 深度定制
+深刻理解业务需求，设计与实现**量身定制**的技术方案，而非套用模板。
+
+### ⚡ 极致性能
+以前沿技术栈实现**闪电级加载速度**与顶级用户体验，Core Web Vitals 全线达标。
+
+</td>
+<td width="50%">
+
+### 🔒 安全可靠
+遵循最佳实践，层层防护，确保系统的**安全性与稳定性**。
+
+### ♻️ 优雅维护
+编写清晰、文档完善、**易于维护**的代码，让后续迭代更从容。
+
+</td>
+</tr>
 </table>
 
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                              TECH STACK                             -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+## 🛠️ 技术矩阵
+
+<div align="center">
+
+### 🔙 Backend · 后端
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### 🎨 Frontend · 前端
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 💾 Database · 数据
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### ⚙️ DevOps · 运维
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                            GITHUB STATS                             -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+## 📊 GitHub 数据
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mark-ait&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=4A90E2&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mark-ait&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A90E2&langs_count=8" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mark-ait&theme=tokyonight&hide_border=true&background=0D1117&stroke=4A90E2&ring=4A90E2&fire=4A90E2" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mark-ait&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4A90E2&line=4A90E2&point=FFFFFF" width="90%" />
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                          FEATURED PROJECTS                          -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 ## 🚀 精选项目
 
-### 📦 OAK-Roles - 多角色权限管理系统
-> WordPress 高级插件 | MVC 架构 | 权限管理
+<table>
+<tr>
+<td width="100%">
 
-允许用户拥有多个角色的强大 WordPress 插件，采用现代 MVC 设计模式。
+### 📦 OAK-Roles — 多角色权限管理系统
 
-**核心特性**：
-- ✨ 多角色同时管理
-- 🔒 完整权限验证与安全防护
-- 🌐 全球多站点支持
-- 📱 响应式用户界面
+[![Repo](https://img.shields.io/badge/📂_仓库-Multiple--Roles-181717?style=flat-square&logo=github)](https://github.com/Mark-ait/Multiple-Roles)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://github.com/Mark-ait/Multiple-Roles)
+[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://github.com/Mark-ait/Multiple-Roles)
+[![License](https://img.shields.io/github/license/Mark-ait/Multiple-Roles?style=flat-square&color=4A90E2)](https://github.com/Mark-ait/Multiple-Roles)
 
-[![GitHub](https://img.shields.io/badge/查看项目-000?style=for-the-badge&logo=github)](https://github.com/Mark-ait/Multiple-Roles)
-[![Documentation](https://img.shields.io/badge/查看文档-4A90E2?style=for-the-badge&logo=readme)](https://github.com/Mark-ait/Multiple-Roles#readme)
+**基于 MVC 架构的 WordPress 高级插件**，让用户能够同时拥有多个角色，并提供完整的权限管理能力。
 
----
+| 核心特性 | 说明 |
+| :--- | :--- |
+| ✨ **多角色并存** | 单个用户可同时持有多个角色，灵活组合权限 |
+| 🔒 **安全防护** | 完整的权限校验、Nonce 验证与越权防护 |
+| 🌐 **多站点兼容** | 完整支持 WordPress Multisite 网络环境 |
+| 📱 **现代 UI** | 响应式管理界面，兼顾桌面与移动体验 |
+| 🏗️ **MVC 架构** | 清晰的目录结构与可扩展设计 |
 
-## 📊 发展历程
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <strong>5+</strong><br/>
-      <small>年开发经验</small>
-    </td>
-    <td align="center">
-      <strong>50+</strong><br/>
-      <small>完成项目数</small>
-    </td>
-    <td align="center">
-      <strong>100%</strong><br/>
-      <small>客户满意度</small>
-    </td>
-    <td align="center">
-      <strong>24/7</strong><br/>
-      <small>技术支持</small>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
+> 💡 *更多项目持续输出中 — 欢迎 ⭐ Star 与 Issue 交流。*
+
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                         MILESTONES / NUMBERS                        -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+## 📈 里程碑
+
+<div align="center">
+
+| 🕒 5+ | 🎯 50+ | 💯 100% | 🛡️ 24/7 |
+| :---: | :---: | :---: | :---: |
+| **年开发经验** | **完成项目** | **客户满意度** | **技术支持** |
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                          PROFESSIONAL SERVICES                      -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 ## 💼 专业服务
 
 <details open>
-<summary><b>🌐 Web 开发与设计</b></summary>
+<summary><b>🌐 Web 开发与设计</b> — 从概念到上线的全流程交付</summary>
+<br/>
 
-- **企业级网站** - 从概念到上线的完整解决方案
-- **电商平台** - 高转化率的购物系统
-- **内容管理系统** - 灵活的 CMS 定制
-- **性能优化** - SEO & 加速优化
-
-</details>
-
-<details>
-<summary><b>⚙️ WordPress 专项服务</b></summary>
-
-- **主题定制开发** - 符合品牌的独特设计
-- **插件开发** - 功能性与可靠性并存
-- **安全加固** - 全方位的安全防护
-- **迁移与维护** - 平稳的技术迁移
+- **企业级网站** — 需求分析 → 原型 → 设计 → 开发 → 上线，一体化交付
+- **电商平台** — 高转化率购物系统，支持多支付与多渠道
+- **内容管理系统** — 灵活 CMS 定制，让内容运营更高效
+- **性能优化** — Core Web Vitals、SEO 与 CDN 全面加速
 
 </details>
 
 <details>
-<summary><b>📈 技术咨询</b></summary>
+<summary><b>⚙️ WordPress 专项服务</b> — 深入生态的专业支持</summary>
+<br/>
 
-- **架构设计** - 可扩展的系统设计
-- **性能分析** - 深度的性能诊断
-- **最佳实践** - 行业级的技术指导
-- **团队培训** - 专业的技术培养
+- **主题定制开发** — 契合品牌调性的独特设计
+- **插件开发** — 功能性与可靠性并重
+- **安全加固** — WAF、备份、监控全方位防护
+- **迁移与维护** — 零停机的平稳技术迁移
+
+</details>
+
+<details>
+<summary><b>📈 技术咨询</b> — 让技术为业务创造价值</summary>
+<br/>
+
+- **架构设计** — 可扩展、可演进的系统蓝图
+- **性能分析** — 深度的性能瓶颈诊断与优化
+- **最佳实践** — 行业级技术规范与代码评审
+- **团队培训** — 体系化的技术能力培养
 
 </details>
 
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                            PHILOSOPHY                              -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
 ## 🌟 技术理念
 
-```
-清晰的代码 + 创新的思维 + 用户第一 = 卓越产品
-```
-
-我坚信：
-- 📝 **代码是为人写的，其次才是为机器**
-- 🎯 **简单优于复杂，实用优于完美**
-- 🤝 **沟通与理解是成功的基石**
-- 🚀 **持续学习，永不停步**
-
----
-
-## 📚 最近发布
-
-| 项目 | 描述 | 技术栈 |
-|------|------|--------|
-| **OAK-Roles** | WordPress 多角色管理插件 | PHP • WordPress |
-| **性能优化指南** | Web 性能优化最佳实践 | Documentation |
-
----
-
-## 🔗 连接世界
-
 <div align="center">
 
-### 让我们一起创造不同
-
-**有想法或项目需要讨论？随时与我联系！**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-蓝色?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-ait/)
-[![Twitter](https://img.shields.io/badge/Twitter-黑色?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Mark_ait)
-[![Portfolio](https://img.shields.io/badge/Portfolio-lilianhua.com-4A90E2?style=for-the-badge&logo=globe)](https://www.lilianhua.com/)
+> **代码不仅是写给机器执行的，更是写给人阅读的。**
+>
+> 优秀的技术方案，应当在 **简洁 · 性能 · 可维护** 之间取得最优解。
 
 </div>
 
 ---
 
-<div align="center">
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                              CONTACT                                -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-### 📈 GitHub 统计
-
-[![Mark-ait's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mark-ait&show_icons=true&theme=gradient&hide_border=true&bg_color=1a1a1a&title_color=4A90E2&text_color=ffffff)](https://github.com/Mark-ait)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mark-ait&layout=compact&theme=gradient&hide_border=true&bg_color=1a1a1a&title_color=4A90E2&text_color=ffffff)](https://github.com/Mark-ait)
-
-</div>
-
----
+## 🤝 与我联系
 
 <div align="center">
 
-## 🎯 2025-2026 目标
+💬 有项目合作、技术咨询或交流想法？随时欢迎！
 
-- 🏆 开源社区贡献
-- 📚 发布技术系列文章
-- 🚀 开发下一代 WordPress 工具
-- 🌍 拓展全球合作
+<br/>
 
----
+<a href="https://www.lilianhua.com/">
+  <img src="https://img.shields.io/badge/🌐_个人网站-lilianhua.com-4A90E2?style=for-the-badge" />
+</a>
+<a href="mailto:lee@8i5.net">
+  <img src="https://img.shields.io/badge/✉️_邮件-lee@8i5.net-EA4335?style=for-the-badge" />
+</a>
+<a href="https://github.com/Mark-ait">
+  <img src="https://img.shields.io/badge/💻_GitHub-Mark--ait-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:4A90E2&height=120&section=footer&text=Thanks+for+visiting!&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" />
 
 </div>
